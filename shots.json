@@ -1,0 +1,6 @@
+[
+  {"file":"screenshots/1-cover.png","query":"?shot=cover&seed=42","description":"Archer selected with movement and attack ranges over the dusk valley."},
+  {"file":"screenshots/2-move.png","query":"?shot=move&seed=42","description":"Lancer movement preview with blue reachable tiles and tactical HUD."},
+  {"file":"screenshots/3-combat.png","query":"?shot=combat&seed=42","description":"Blade attack forecast against a raider with combat readout."},
+  {"file":"screenshots/4-enemy.png","query":"?shot=enemy&seed=42","description":"Enemy phase with turn order, elite captain, and full force visible."}
+]
